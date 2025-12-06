@@ -1,0 +1,1 @@
+document.write("Welcome to SSSTech Educatre")

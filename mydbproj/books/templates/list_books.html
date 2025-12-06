@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Books details</title>
+</head>
+
+<h1>Books</h1>
+<a href="{% url 'list_books' %}">Add Book</a>
+<ul>
+  {% for book in books %}
+    <li>
+      {{ book.id }} by {{ book.name }} ({{ book.description }}) ({{ book.cost }}) ({{ book.author_name }})
+      <a href="{% url 'edit_book' book.id %}">Edit</a>
+      <a href="{% url 'delete_book' book.id %}">Delete</a>
+    </li>
+  {% endfor %}
+</ul>
+
+<body>
+
+</body>
+</html>
