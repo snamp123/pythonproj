@@ -1,0 +1,28 @@
+1) install python
+    python --version
+2) install mySQL dbDependencits
+3) django-admin startproject mydbproj
+4) cd mydbproj
+5) start App wich u want to create in this project // running project
+6) python manage.py startapp books
+7)
+
+
+
+Project structure after setup
+- hello_project/
+    - init.py
+    - settings.py
+    - urls.py
+    - wsgi.py
+    - asgi.py
+- hello/
+    - migrations/
+    - init.py
+    - admin.py
+    - apps.py
+    - models.py
+    - tests.py
+    - views.py
+    - urls.py
+    - manage.py
